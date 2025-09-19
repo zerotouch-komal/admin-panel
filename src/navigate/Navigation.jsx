@@ -193,7 +193,7 @@ const Navigation = ({ isSidebarOpen, closeSidebar, forceOpen }) => {
                 >
                   <span className="flex font-semibold items-center space-x-3">
                     <FaEnvelope className=" text-lg" />
-                    <span>Enquiry</span>
+                    <span>Orders</span>
                   </span>
                   {openMenu === "enquiry" ? (
                     <FaChevronUp size={10} />
@@ -211,7 +211,7 @@ const Navigation = ({ isSidebarOpen, closeSidebar, forceOpen }) => {
                       to="/view-enquiry-history"
                       className="block px-4 hover:font-semibold font-semibold py-2 ml-3 pl-2 text-gray-400 hover:text-gray-200 hover:bg-slate-800 hover:rounded-none text-sm  rounded-md mr-3 transition-colors"
                     >
-                      View Enquiries
+                      View Orders
                     </Link>
                   </li>
                 </ul>

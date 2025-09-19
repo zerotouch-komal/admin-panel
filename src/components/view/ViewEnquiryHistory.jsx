@@ -215,12 +215,12 @@ const EnquiryHistory = () => {
   return (
     <div>
       <h2 className="text-md text-gray-400 font-semibold ml-10 mt-14">
-        ENQUIRIES
+        ORDERS
       </h2>
       <div className="bg-white rounded-lg md:mx-4 lg:mx-6 max-xl:8 max-sm:mx-2 my-4 shadow-lg p-6">
         <div className="flex flex-col lg:flex-row px-5">
           <div className="flex flex-col lg:flex-row items-center gap-2 lg:gap-2 w-full lg:w-auto">
-            <h2 className="text-lg font-medium lg:w-36">Enquiry History</h2>
+            <h2 className="text-lg font-medium lg:w-36">Orders History</h2>
             <div className="relative">
               <button
                 className="flex items-center gap-1 mr-4"
